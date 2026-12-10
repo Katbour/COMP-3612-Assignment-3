@@ -19,7 +19,7 @@ paintingsRoutes.handlePaintingsByYear(app);
 paintingsRoutes.handlePaintingsByText(app);
 paintingsRoutes.handlePaintingsByColor(app);
 
-let port = 8080;
+let port = process.env.PORT;
 app.listen(port, () => {
     console.log("Server running at port= " + port);
 }); 
