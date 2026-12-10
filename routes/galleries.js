@@ -1,4 +1,9 @@
+/*
+File: galleries.js
 
+Fetches the data from galleries.json and handles its possible routes. 
+It filters the data and returns the appropriate results as JSON data
+*/
 const galleries = require("../data/galleries.json");
 
 const jsonMessage = (msg) => {

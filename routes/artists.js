@@ -1,3 +1,10 @@
+/*
+File: artists.js
+
+Fetches the data from artists.json and handles its possible routes.
+It filters the data and returns the appropriate results as JSON data
+
+*/
 
 const artists = require("../data/artists.json");
 

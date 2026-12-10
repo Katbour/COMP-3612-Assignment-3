@@ -1,3 +1,10 @@
+/*
+File: server.js
+
+Contains the code for the server. 
+Listens for requests and uses the routes from artists.js, galleries.js, and paintings.js
+*/
+
 const express = require('express');
 const app = express(); 
 

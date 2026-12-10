@@ -1,3 +1,9 @@
+/*
+File: paintings.js
+
+Fetches the data from paintings-nested.json and handles its possible routes. 
+It filters the data and returns the appropriate results as JSON data
+*/
 
 const paintings = require("../data/paintings-nested.json");
 
